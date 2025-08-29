@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Amri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('uno.jpeg'); background-size: cover;">
+
+<div class="container">
+    <h1>Bank Amri</h1>
+    <p>Saldo Anda: <strong>Rp <span id="saldoDisplay">0</span></strong></p>
+
+    <select id="menu">
+        <option value="deposit">Isi Saldo</option>
+        <option value="withdraw">Tarik Saldo</option>
+        <option value="check">Cek Saldo</option>
+    </select>
+    <input type="number" id="amount" placeholder="Jumlah">
+    <button id="submitBtn">Proses</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="tscript.js"></script>
+</body>
+</html>
